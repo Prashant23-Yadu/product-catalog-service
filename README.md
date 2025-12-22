@@ -139,11 +139,7 @@ Field
     "message": "Validation Failed: price: Price cannot be negative., partNumber: Part number is required."
 }
 
-7. Assumptions and Limitations
 
-Persistence: MySQL was chosen for persistence over an in-memory structure.
-Schema Management: We used spring.jpa.hibernate.ddl-auto=update.
-API Scope: The API was strictly limited to the 6 core functionalities required. Update/Delete operations were not implemented.
 
 
 7. Assumptions and Limitations (Enhanced)
